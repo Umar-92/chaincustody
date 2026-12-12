@@ -1,0 +1,86 @@
+.cc-card {
+  background-color: var(--cc-surface);
+  border: 1px solid var(--cc-slate-200);
+  border-radius: var(--cc-radius-lg);
+  box-shadow: var(--cc-shadow-sm);
+}
+
+.cc-stat-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 11px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.cc-role-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.38rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  padding: 0.35rem 0.7rem;
+  border-radius: 999px;
+}
+
+.cc-role-Officer {
+  background-color: rgba(37, 99, 235, 0.2);
+  color: #93c5fd;
+  border: 1px solid rgba(96, 165, 250, 0.35);
+}
+
+.cc-role-LabTech {
+  background-color: rgba(13, 148, 136, 0.2);
+  color: #5eead4;
+  border: 1px solid rgba(45, 212, 191, 0.35);
+}
+
+.cc-role-Judge {
+  background-color: rgba(217, 119, 6, 0.22);
+  color: #fcd34d;
+  border: 1px solid rgba(251, 191, 36, 0.35);
+}
+
+.cc-role-Admin {
+  background-color: rgba(220, 38, 38, 0.2);
+  color: #fca5a5;
+  border: 1px solid rgba(248, 113, 113, 0.35);
+}
+
+.cc-status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.28rem 0.65rem;
+  font-size: 0.76rem;
+  font-weight: 600;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.cc-table th {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--cc-slate-500);
+  background-color: var(--cc-slate-100);
+  border-bottom-color: var(--cc-slate-200);
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+}
+
+.cc-table td {
+  vertical-align: middle;
+  border-bottom-color: var(--cc-slate-100);
+}
+
+.cc-toast-stack {
+  position: fixed;
+  top: 76px;
+  right: 20px;
+  z-index: 1080;
+  width: min(440px, calc(100vw - 32px));
+}

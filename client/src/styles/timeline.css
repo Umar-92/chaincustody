@@ -1,0 +1,88 @@
+.cc-timeline {
+  position: relative;
+  padding-left: 2.25rem;
+  margin-top: 0.5rem;
+}
+
+.cc-timeline::before {
+  content: '';
+  position: absolute;
+  left: 15px;
+  top: 8px;
+  bottom: 8px;
+  width: 2px;
+  background: linear-gradient(180deg, var(--cc-primary), var(--cc-teal), var(--cc-amber));
+  opacity: 0.35;
+}
+
+.cc-timeline-item {
+  position: relative;
+  margin-bottom: 1.35rem;
+}
+
+.cc-timeline-item:last-child {
+  margin-bottom: 0;
+}
+
+.cc-timeline-marker {
+  position: absolute;
+  left: -2.25rem;
+  top: 0.25rem;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  box-shadow: 0 0 0 4px var(--cc-bg);
+}
+
+.cc-marker-seizure {
+  background-color: var(--cc-primary);
+}
+
+.cc-marker-transfer {
+  background-color: var(--cc-purple);
+}
+
+.cc-marker-lab {
+  background-color: var(--cc-teal);
+}
+
+.cc-marker-court {
+  background-color: var(--cc-amber);
+}
+
+.cc-timeline-card {
+  background: var(--cc-surface);
+  border: 1px solid var(--cc-slate-200);
+  border-radius: var(--cc-radius-md);
+  padding: 1rem 1.15rem;
+  box-shadow: var(--cc-shadow-sm);
+}
+
+.cc-flow-step {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.35rem 0.7rem;
+  border-radius: 8px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  border: 1px solid var(--cc-slate-200);
+  background: var(--cc-slate-100);
+  color: var(--cc-slate-500);
+}
+
+.cc-flow-step.is-complete {
+  background: rgba(13, 148, 136, 0.12);
+  border-color: rgba(13, 148, 136, 0.35);
+  color: #0f766e;
+}
+
+.cc-flow-step.is-current {
+  background: rgba(37, 99, 235, 0.12);
+  border-color: rgba(37, 99, 235, 0.45);
+  color: #1d4ed8;
+}
